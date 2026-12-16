@@ -52,7 +52,7 @@ export default async function CustomerDashboardPage() {
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
           <h2 className="text-2xl font-bold text-[#012169]">
-            Welcome to VERICORE FINANCIAL
+            Welcome to BOA
           </h2>
           <p className="text-sm text-[#4A5568]">
             {customer?.fullName ?? current.user.email} • Account {customer?.accountNumber ?? "—"}

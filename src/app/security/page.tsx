@@ -7,7 +7,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 
 const SECURITY_RULES = [
-  "VERICORE FINANCIAL will never ask you to disclose your card PIN or CVV through email, telephone, or social media.",
+  "BOA will never ask you to disclose your card PIN or CVV through email, telephone, or social media.",
   "Never share your OTP with another person.",
   "Only access your account through our official website.",
   "Do not click suspicious links claiming to offer card activation or account verification.",
@@ -24,7 +24,7 @@ export default function SecurityCenterPage() {
       <div className="bg-[#012169] text-white border-b border-[#D9E1EC]">
         <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
           <div className="text-xs font-bold uppercase tracking-wider text-[#D9E1EC]">
-            VERICORE Security Center
+            BOA Security Center
           </div>
           <h1 className="mt-1 text-3xl sm:text-4xl font-bold text-white">
             Your Security Is Our Priority.
@@ -89,7 +89,7 @@ export default function SecurityCenterPage() {
                 Zero CVV &amp; PIN Disclosure Policy
               </div>
               <p className="leading-relaxed">
-                Neither VERICORE customer support nor banking operations administrators can ever view your card PIN, CVV, or full card digits inside our systems.
+                Neither BOA customer support nor banking operations administrators can ever view your card PIN, CVV, or full card digits inside our systems.
               </p>
             </CardContent>
           </Card>

@@ -199,7 +199,7 @@ export async function POST(request: Request) {
       riskNotesList.push(`${recentCount} card applications submitted within 24 hours.`);
     }
 
-    // Generate unique reference number VC-APP-YYYY-XXX
+    // Generate unique reference number BOA-APP-YYYY-XXX
     const totalCount = await prisma.cardApplication.count();
     let seq = totalCount + 1;
     let referenceNumber = generateApplicationReference(seq);

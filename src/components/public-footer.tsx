@@ -74,13 +74,13 @@ export function PublicFooter() {
               Security &amp; Demo Disclosure
             </h4>
             <p className="text-xs text-[#D9E1EC] leading-relaxed">
-              VERICORE FINANCIAL is a digital banking portfolio platform. Simulated cards are clearly labeled DEMO. We never collect raw card PINs, CVVs, or full PANs.
+              BOA is a digital banking portfolio platform. Simulated cards are clearly labeled DEMO. We never collect raw card PINs, CVVs, or full PANs.
             </p>
           </div>
         </div>
 
         <div className="mt-10 border-t border-white/15 pt-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#B8C4D6]">
-          <p>© {new Date().getFullYear()} VERICORE FINANCIAL. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} BOA. All rights reserved.</p>
           <p>Digital Banking Platform • Protected Card Issuance &amp; Fraud Monitoring</p>
         </div>
       </div>

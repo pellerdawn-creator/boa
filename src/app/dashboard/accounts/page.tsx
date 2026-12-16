@@ -26,7 +26,7 @@ export default async function MyAccountsPage() {
         <CardHeader className="border-b border-[#D9E1EC] flex flex-row items-center justify-between">
           <CardTitle className="flex items-center gap-2">
             <Wallet className="h-5 w-5 text-[#012169]" />
-            VERICORE Digital Checking Account
+            BOA Digital Checking Account
           </CardTitle>
           <div className="flex items-center gap-2">
             <span className="rounded bg-[#012169] px-2 py-0.5 text-[10px] font-bold text-white">

@@ -29,7 +29,7 @@ export default async function DashboardLayout({
         email: current.user.email,
         emailVerified: current.user.emailVerified,
         fullName: current.user.customer?.fullName ?? current.user.email,
-        accountNumber: current.user.customer?.accountNumber ?? "VC-PENDING",
+        accountNumber: current.user.customer?.accountNumber ?? "BOA-PENDING",
         unreadNotifications,
       }}
     >

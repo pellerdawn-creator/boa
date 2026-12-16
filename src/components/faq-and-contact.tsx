@@ -8,7 +8,7 @@ import { Card, CardContent } from "./ui/card";
 
 const FAQS = [
   {
-    q: "How do I apply for a Virtual or Physical Debit Card with VERICORE FINANCIAL?",
+    q: "How do I apply for a Virtual or Physical Debit Card with BOA?",
     a: "Complete the online Card Application Form on the homepage or inside your Customer Dashboard. After banking operations review and approval, your card is issued through our authorized card issuer and immediately visible in My Cards.",
   },
   {
@@ -16,11 +16,11 @@ const FAQS = [
     a: "You can freeze or unfreeze an active card in one click from My Cards. Reporting a card as lost or stolen blocks the card immediately and queues a replacement request.",
   },
   {
-    q: "Will VERICORE FINANCIAL ever ask for my Card PIN, CVV, or OTP?",
-    a: "No. VERICORE FINANCIAL will never ask you to disclose your card PIN, CVV, or OTP through email, telephone, or social media. Always report suspicious messages to our Security Center.",
+    q: "Will BOA ever ask for my Card PIN, CVV, or OTP?",
+    a: "No. BOA will never ask you to disclose your card PIN, CVV, or OTP through email, telephone, or social media. Always report suspicious messages to our Security Center.",
   },
   {
-    q: "Are full card numbers or CVVs stored or emailed by VERICORE?",
+    q: "Are full card numbers or CVVs stored or emailed by BOA?",
     a: "Never. Only safe issuer references, card network, masked last four digits, and expiration month/year are displayed in dashboards and portals.",
   },
 ];
@@ -93,7 +93,7 @@ export function ContactSupportSection() {
             <Mail className="h-4 w-4 text-[#012169] mt-1 shrink-0" />
             <div>
               <div className="font-bold text-[#012169]">Customer Support</div>
-              <div className="text-[#4A5568]">support@vericore.financial</div>
+              <div className="text-[#4A5568]">support@boa.com</div>
             </div>
           </div>
           <div className="flex items-start gap-3">
@@ -120,7 +120,7 @@ export function ContactSupportSection() {
               <CheckCircle2 className="mx-auto h-10 w-10 text-emerald-700" />
               <h4 className="text-lg font-bold text-[#012169]">Support Ticket Logged</h4>
               <p className="text-sm text-[#4A5568] max-w-md mx-auto">
-                Thank you, {name}. A VERICORE banking specialist will reply to{" "}
+                Thank you, {name}. A BOA banking specialist will reply to{" "}
                 <strong className="text-[#1A202C]">{email}</strong>.
               </p>
               <Button
@@ -165,7 +165,7 @@ export function ContactSupportSection() {
                 <Textarea
                   id="support-msg"
                   required
-                  placeholder="Include your Application Reference (e.g., VC-APP-2026-001) if applicable..."
+                  placeholder="Include your Application Reference (e.g., BOA-APP-2026-001) if applicable..."
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                 />

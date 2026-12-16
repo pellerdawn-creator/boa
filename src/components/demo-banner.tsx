@@ -10,11 +10,11 @@ export function DemoModeBanner() {
             DEMO
           </span>
           <span className="text-[#EEF2F7]">
-            VERICORE FINANCIAL Digital Banking Portfolio Environment — Simulated cards &amp; balances are clearly marked DEMO.
+            BOA Digital Banking Portfolio Environment — Simulated cards &amp; balances are clearly marked DEMO.
           </span>
         </div>
         <div className="hidden md:flex items-center gap-3 text-[11px] text-[#B8C4D6]">
-          <span>Customer: elena.vance@vericore-demo.com</span>
+          <span>Customer: elena.vance@boa.com</span>
           <span>|</span>
           <span>Admin: /admin</span>
         </div>

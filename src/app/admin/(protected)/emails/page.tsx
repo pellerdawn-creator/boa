@@ -296,7 +296,7 @@ export default function AdminEmailCenterPage() {
         <Card className="lg:col-span-6 shadow-none">
           <CardHeader className="border-b border-[#D9E1EC]">
             <CardTitle>Live Email Preview</CardTitle>
-            <CardDescription>Branded VERICORE FINANCIAL template preview</CardDescription>
+            <CardDescription>Branded BOA template preview</CardDescription>
           </CardHeader>
           <CardContent className="p-6">
             {preview ? (
@@ -304,7 +304,7 @@ export default function AdminEmailCenterPage() {
                 <div className="h-1.5 bg-[#E31837]" />
                 <div className="bg-[#012169] px-5 py-4 text-white">
                   <div className="text-[11px] text-[#D9E1EC]">Subject: {subject}</div>
-                  <div className="text-base font-bold mt-1">VERICORE FINANCIAL</div>
+                  <div className="text-base font-bold mt-1">BOA</div>
                 </div>
                 <div className="bg-white p-5 text-sm leading-relaxed text-[#1A202C] whitespace-pre-wrap">
                   {preview.text}

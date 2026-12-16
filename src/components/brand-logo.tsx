@@ -38,7 +38,7 @@ export function BrandLogo({
             isLight ? "text-white" : "text-[#012169]"
           )}
         >
-          VERICORE <span className="font-normal">FINANCIAL</span>
+          BOA
         </div>
         <div
           className={cn(

@@ -58,7 +58,7 @@ export function ShowcaseCardArt({
         </svg>
       </div>
 
-      {/* Middle row: EMV Chip + VERICORE geometric mark */}
+      {/* Middle row: EMV Chip + BOA geometric mark */}
       <div className="relative z-10 flex items-center justify-between my-auto pt-1">
         {/* Realistic etched EMV chip */}
         <svg width="32" height="24" viewBox="0 0 36 27" fill="none" aria-hidden="true">
@@ -88,11 +88,11 @@ export function ShowcaseCardArt({
         </svg>
       </div>
 
-      {/* Bottom row: VERICORE FINANCIAL + Network Mark */}
+      {/* Bottom row: BOA + Network Mark */}
       <div className="relative z-10 flex items-end justify-between">
         <div>
           <div className={`text-[9px] font-bold tracking-[0.14em] uppercase ${wordColor}`}>
-            VERICORE FINANCIAL
+            BOA
           </div>
           <div className="text-[8px] font-bold tracking-wider uppercase opacity-75">
             DEMO DEBIT
@@ -127,7 +127,7 @@ export function MobileBankingPhoneMockup() {
 
         <div className="px-3.5 pb-4 pt-1 space-y-2.5 text-[#1A202C]">
           <div className="flex items-center justify-between text-[10px] text-[#4A5568]">
-            <span className="font-bold text-[#012169]">VERICORE APP</span>
+            <span className="font-bold text-[#012169]">BOA APP</span>
             <span className="rounded bg-[#EEF2F7] px-1.5 py-0.5 font-bold text-[#012169]">
               DEMO
             </span>
@@ -159,7 +159,7 @@ export function MobileBankingPhoneMockup() {
       {/* Floating crimson card accent peeking top-right like reference banner */}
       <div className="hidden sm:flex absolute -right-6 top-8 w-28 aspect-[1.58/1] rounded-[6px] bg-gradient-to-br from-[#E31837] to-[#98081F] p-2 text-white shadow-lg flex-col justify-between border border-white/25">
         <div className="h-2.5 w-3.5 rounded-[2px] bg-amber-200/80" />
-        <div className="text-[8px] font-bold tracking-wider uppercase">VERICORE •••• 4821</div>
+        <div className="text-[8px] font-bold tracking-wider uppercase">BOA •••• 4821</div>
       </div>
     </div>
   );
@@ -168,7 +168,7 @@ export function MobileBankingPhoneMockup() {
 export function FeatureOutlineIcon({
   kind,
 }: {
-  kind: "card-navy" | "checking-red" | "alerts-red" | "vericore-lockup";
+  kind: "card-navy" | "checking-red" | "alerts-red" | "boa-lockup";
 }) {
   if (kind === "card-navy") {
     return (
@@ -232,7 +232,7 @@ export function FeatureOutlineIcon({
     <div className="min-h-[42px] flex flex-col justify-center">
       <div className="flex items-center gap-2">
         <span className="text-[19px] font-bold tracking-[0.06em] text-[#012169] leading-none">
-          VERICORE
+          BOA
         </span>
         <ShieldCheck className="h-6 w-6 text-[#012169]" />
       </div>

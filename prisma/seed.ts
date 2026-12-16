@@ -4,14 +4,14 @@ import bcrypt from "bcryptjs";
 const prisma = new PrismaClient();
 
 async function main() {
-  console.log("Seeding VERICORE FINANCIAL Digital Banking PostgreSQL database...");
+  console.log("Seeding BOA Digital Banking PostgreSQL database...");
 
-  const adminHash = await bcrypt.hash("AdminVericore#2026", 12);
+  const adminHash = await bcrypt.hash("AdminBOA#2026", 12);
   const customerHash = await bcrypt.hash("CustomerDemo#2026", 12);
 
   // 1. Seed Administrator (MFA enabled, TOTP Secret: JBSWY3DPEHPK3PXP)
   const adminUser = await prisma.user.upsert({
-    where: { email: "admin@vericore.financial" },
+    where: { email: "admin@boa.com" },
     update: {
       passwordHash: adminHash,
       role: "ADMIN",
@@ -21,7 +21,7 @@ async function main() {
       mfaSecret: "JBSWY3DPEHPK3PXP",
     },
     create: {
-      email: "admin@vericore.financial",
+      email: "admin@boa.com",
       passwordHash: adminHash,
       role: "ADMIN",
       emailVerified: true,
@@ -34,78 +34,78 @@ async function main() {
   // 2. Seed Fictional Digital Banking Customers
   const customersData = [
     {
-      email: "elena.vance@vericore-demo.com",
+      email: "elena.vance@boa.com",
       fullName: "Elena Vance",
       phone: "+1 (212) 555-0142",
       country: "United States",
       address: "450 Lexington Ave, Apt 14B, New York, NY 10017",
       dateOfBirth: "1991-06-14",
-      accountNumber: "VC-88401923",
+      accountNumber: "BOA-88401923",
       accountStatus: "ACTIVE" as const,
       balanceCents: 1482550, // $14,825.50
       identityVerificationStatus: "VERIFIED" as const,
       emailVerified: true,
     },
     {
-      email: "marcus.sterling@vericore-demo.com",
+      email: "marcus.sterling@boa.com",
       fullName: "Marcus Sterling",
       phone: "+1 (415) 555-0188",
       country: "United States",
       address: "780 Mission St, Suite 400, San Francisco, CA 94103",
       dateOfBirth: "1987-11-03",
-      accountNumber: "VC-73920144",
+      accountNumber: "BOA-73920144",
       accountStatus: "ACTIVE" as const,
       balanceCents: 642000,
       identityVerificationStatus: "VERIFIED" as const,
       emailVerified: true,
     },
     {
-      email: "hannah.brooks@vericore-demo.com",
+      email: "hannah.brooks@boa.com",
       fullName: "Hannah Brooks",
       phone: "+1 (416) 555-0191",
       country: "Canada",
       address: "120 Adelaide St W, Toronto, ON M5H 1T1",
       dateOfBirth: "1994-03-22",
-      accountNumber: "VC-55192837",
+      accountNumber: "BOA-55192837",
       accountStatus: "ACTIVE" as const,
       balanceCents: 319075,
       identityVerificationStatus: "VERIFIED" as const,
       emailVerified: true,
     },
     {
-      email: "victor.mercer@vericore-demo.com",
+      email: "victor.mercer@boa.com",
       fullName: "Victor K. Mercer",
       phone: "+44 20 7946 0921",
       country: "United Kingdom",
       address: "18 Bishopsgate, London EC2N 4BQ",
       dateOfBirth: "1983-09-09",
-      accountNumber: "VC-39104812",
+      accountNumber: "BOA-39104812",
       accountStatus: "PENDING_REVIEW" as const,
       balanceCents: 0,
       identityVerificationStatus: "FLAGGED" as const,
       emailVerified: false,
     },
     {
-      email: "sophia.chen@vericore-demo.com",
+      email: "sophia.chen@boa.com",
       fullName: "Sophia Chen",
       phone: "+65 6555 0177",
       country: "Singapore",
       address: "10 Marina Blvd, Tower 2, Singapore 018983",
       dateOfBirth: "1990-01-29",
-      accountNumber: "VC-66401955",
+      accountNumber: "BOA-66401955",
       accountStatus: "ACTIVE" as const,
       balanceCents: 890500,
       identityVerificationStatus: "VERIFIED" as const,
       emailVerified: true,
     },
     {
-      email: "david.alvarez@vericore-demo.com",
+      email: "david.alvarez@boa.com",
       fullName: "David Alvarez",
       phone: "+1 (617) 555-0133",
       country: "United States",
       address: "200 Clarendon St, Boston, MA 02116",
       dateOfBirth: "1996-08-18",
-      accountNumber: "VC-90218473",
+      accountNumber: "BOA-90218473",
       accountStatus: "PENDING_REVIEW" as const,
       balanceCents: 125000,
       identityVerificationStatus: "PENDING" as const,
@@ -177,17 +177,17 @@ async function main() {
   const now = Date.now();
   const daysAgo = (d: number) => new Date(now - d * 24 * 60 * 60 * 1000);
 
-  const elena = customerMap.get("elena.vance@vericore-demo.com")!;
-  const marcus = customerMap.get("marcus.sterling@vericore-demo.com")!;
-  const hannah = customerMap.get("hannah.brooks@vericore-demo.com")!;
-  const victor = customerMap.get("victor.mercer@vericore-demo.com")!;
-  const sophia = customerMap.get("sophia.chen@vericore-demo.com")!;
-  const david = customerMap.get("david.alvarez@vericore-demo.com")!;
+  const elena = customerMap.get("elena.vance@boa.com")!;
+  const marcus = customerMap.get("marcus.sterling@boa.com")!;
+  const hannah = customerMap.get("hannah.brooks@boa.com")!;
+  const victor = customerMap.get("victor.mercer@boa.com")!;
+  const sophia = customerMap.get("sophia.chen@boa.com")!;
+  const david = customerMap.get("david.alvarez@boa.com")!;
 
   // 3. Seed 10 Demo Card Applications
   const apps = [
     {
-      referenceNumber: "VC-APP-2026-001",
+      referenceNumber: "BOA-APP-2026-001",
       customer: elena,
       cardType: "VIRTUAL_DEBIT" as const,
       requestType: "NEW_CARD" as const,
@@ -209,7 +209,7 @@ async function main() {
       },
     },
     {
-      referenceNumber: "VC-APP-2026-002",
+      referenceNumber: "BOA-APP-2026-002",
       customer: elena,
       cardType: "PHYSICAL_DEBIT" as const,
       requestType: "NEW_CARD" as const,
@@ -231,7 +231,7 @@ async function main() {
       },
     },
     {
-      referenceNumber: "VC-APP-2026-003",
+      referenceNumber: "BOA-APP-2026-003",
       customer: elena,
       cardType: "PHYSICAL_DEBIT" as const,
       requestType: "NEW_CARD" as const,
@@ -244,7 +244,7 @@ async function main() {
       reviewedAt: null,
     },
     {
-      referenceNumber: "VC-APP-2026-004",
+      referenceNumber: "BOA-APP-2026-004",
       customer: marcus,
       cardType: "VIRTUAL_DEBIT" as const,
       requestType: "NEW_CARD" as const,
@@ -266,7 +266,7 @@ async function main() {
       },
     },
     {
-      referenceNumber: "VC-APP-2026-005",
+      referenceNumber: "BOA-APP-2026-005",
       customer: hannah,
       cardType: "REPLACEMENT_CARD" as const,
       requestType: "REPLACEMENT" as const,
@@ -276,7 +276,7 @@ async function main() {
       existingCardLastFour: "3155",
       existingExpiryMonth: 11,
       existingExpiryYear: 2028,
-      issuingBank: "VERICORE FINANCIAL",
+      issuingBank: "BOA",
       status: "PENDING_REVIEW" as const,
       riskLevel: "MEDIUM" as const,
       riskNotes: "Replacement requested for lost physical card; confirm address before blocking & re-issuing.",
@@ -286,7 +286,7 @@ async function main() {
       reviewedAt: null,
     },
     {
-      referenceNumber: "VC-APP-2026-006",
+      referenceNumber: "BOA-APP-2026-006",
       customer: victor,
       cardType: "PHYSICAL_DEBIT" as const,
       requestType: "NEW_CARD" as const,
@@ -300,7 +300,7 @@ async function main() {
       reviewedAt: daysAgo(6),
     },
     {
-      referenceNumber: "VC-APP-2026-007",
+      referenceNumber: "BOA-APP-2026-007",
       customer: sophia,
       cardType: "VIRTUAL_DEBIT" as const,
       requestType: "NEW_CARD" as const,
@@ -313,7 +313,7 @@ async function main() {
       reviewedAt: daysAgo(2),
     },
     {
-      referenceNumber: "VC-APP-2026-008",
+      referenceNumber: "BOA-APP-2026-008",
       customer: david,
       cardType: "PHYSICAL_DEBIT" as const,
       requestType: "NEW_CARD" as const,
@@ -326,7 +326,7 @@ async function main() {
       reviewedAt: null,
     },
     {
-      referenceNumber: "VC-APP-2026-009",
+      referenceNumber: "BOA-APP-2026-009",
       customer: marcus,
       cardType: "REPLACEMENT_CARD" as const,
       requestType: "REPLACEMENT" as const,
@@ -336,7 +336,7 @@ async function main() {
       existingCardLastFour: "5521",
       existingExpiryMonth: 4,
       existingExpiryYear: 2027,
-      issuingBank: "VERICORE FINANCIAL",
+      issuingBank: "BOA",
       status: "ADDITIONAL_INFO_REQUIRED" as const,
       riskLevel: "MEDIUM" as const,
       riskNotes: "Requested confirmation of updated San Francisco mailing suite.",
@@ -346,7 +346,7 @@ async function main() {
       reviewedAt: daysAgo(4),
     },
     {
-      referenceNumber: "VC-APP-2026-010",
+      referenceNumber: "BOA-APP-2026-010",
       customer: victor,
       cardType: "REPLACEMENT_CARD" as const,
       requestType: "REPLACEMENT" as const,
@@ -356,7 +356,7 @@ async function main() {
       existingCardLastFour: "0341",
       existingExpiryMonth: 2,
       existingExpiryYear: 2027,
-      issuingBank: "VERICORE FINANCIAL",
+      issuingBank: "BOA",
       status: "ESCALATED" as const,
       riskLevel: "CRITICAL" as const,
       riskNotes: "Suspected unauthorized activity flag requires Senior Fraud Operations review.",
@@ -413,8 +413,8 @@ async function main() {
           issuedAt: createdApp.reviewedAt ?? createdApp.submittedAt,
         },
       });
-      if (app.referenceNumber === "VC-APP-2026-001") elenaPrimaryCardId = issued.id;
-      if (app.referenceNumber === "VC-APP-2026-002") elenaSecondCardId = issued.id;
+      if (app.referenceNumber === "BOA-APP-2026-001") elenaPrimaryCardId = issued.id;
+      if (app.referenceNumber === "BOA-APP-2026-002") elenaSecondCardId = issued.id;
     }
 
     await prisma.emailLog.create({
@@ -429,10 +429,10 @@ async function main() {
               : "application_received",
         subject:
           app.status === "ISSUED"
-            ? "Your VERICORE Card Is Ready"
+            ? "Your BOA Card Is Ready"
             : app.status === "APPROVED"
-              ? "Your VERICORE Card Application Has Been Approved"
-              : "Your VERICORE Card Application Has Been Received",
+              ? "Your BOA Card Application Has Been Approved"
+              : "Your BOA Card Application Has Been Received",
         bodyPreview: `Demo banking notice for ${app.customer.fullName} (${app.referenceNumber})`,
         deliveryStatus: "SIMULATED",
         providerMessageId: `sim_seed_${app.referenceNumber}`,
@@ -498,7 +498,7 @@ async function main() {
         customerId: elena.customerId,
         cardId: elenaPrimaryCardId,
         reference: "TXN-DEMO-9015",
-        merchant: "VERICORE Card Issuance Fee (Waived)",
+        merchant: "BOA Card Issuance Fee (Waived)",
         category: "Banking Service",
         amountCents: 0,
         type: "CARD_ISSUANCE",
@@ -522,7 +522,7 @@ async function main() {
       {
         customerId: elena.customerId,
         type: "INFO",
-        title: "Card Application VC-APP-2026-003 Received",
+        title: "Card Application BOA-APP-2026-003 Received",
         message: "Your physical debit card application is currently awaiting review by our banking operations team.",
       },
     ],
@@ -535,21 +535,21 @@ async function main() {
         adminId: adminUser.id,
         action: "CARD_ISSUED",
         entityType: "CardApplication",
-        entityId: "VC-APP-2026-001",
+        entityId: "BOA-APP-2026-001",
         metadata: { issuerCardReference: "iss_demo_elena_4242", lastFour: "4242" },
       },
       {
         adminId: adminUser.id,
         action: "APPLICATION_REJECTED",
         entityType: "CardApplication",
-        entityId: "VC-APP-2026-006",
+        entityId: "BOA-APP-2026-006",
         metadata: { reason: "Unverified identity and email ownership" },
       },
       {
         adminId: adminUser.id,
         action: "APPLICATION_ESCALATED",
         entityType: "CardApplication",
-        entityId: "VC-APP-2026-010",
+        entityId: "BOA-APP-2026-010",
         metadata: { reason: "Suspected unauthorized activity flag" },
       },
     ],

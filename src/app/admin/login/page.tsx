@@ -73,7 +73,7 @@ export default function AdminLoginPage() {
         return;
       }
       if (data.user?.role !== "ADMIN") {
-        setError("Access denied: Restricted to authorized VERICORE administrators.");
+        setError("Access denied: Restricted to authorized BOA administrators.");
         return;
       }
       if (data.requiresMfa) {
@@ -163,7 +163,7 @@ export default function AdminLoginPage() {
                     id="admin-email"
                     type="email"
                     required
-                    placeholder="admin@vericore.financial"
+                    placeholder="admin@boa.com"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                   />
@@ -197,8 +197,8 @@ export default function AdminLoginPage() {
                       Demo Mode Admin Account
                     </div>
                     <div className="text-xs text-[#4A5568] font-mono space-y-0.5">
-                      <div>Email: admin@vericore.financial</div>
-                      <div>Pass: AdminVericore#2026</div>
+                      <div>Email: admin@boa.com</div>
+                      <div>Pass: AdminBOA#2026</div>
                       <div>TOTP Secret: JBSWY3DPEHPK3PXP</div>
                     </div>
                     <Button
@@ -207,8 +207,8 @@ export default function AdminLoginPage() {
                       size="sm"
                       className="w-full"
                       onClick={() => {
-                        setEmail("admin@vericore.financial");
-                        setPassword("AdminVericore#2026");
+                        setEmail("admin@boa.com");
+                        setPassword("AdminBOA#2026");
                       }}
                     >
                       Fill Demo Admin Credentials

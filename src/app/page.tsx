@@ -81,7 +81,7 @@ const CARD_SHOWCASE: {
 ];
 
 const FEATURE_STRIP: {
-  icon: "card-navy" | "checking-red" | "alerts-red" | "vericore-lockup";
+  icon: "card-navy" | "checking-red" | "alerts-red" | "boa-lockup";
   headingColor: string;
   title: string;
   body: string;
@@ -113,10 +113,10 @@ const FEATURE_STRIP: {
     href: "/security",
   },
   {
-    icon: "vericore-lockup",
+    icon: "boa-lockup",
     headingColor: "text-[#012169]",
     title: "Solutions built around you",
-    body: "VERICORE combines dedicated banking operations review and authorized issuer protection for every card.",
+    body: "BOA combines dedicated banking operations review and authorized issuer protection for every card.",
     linkLabel: "Get started",
     href: "#apply-card",
   },
@@ -213,7 +213,7 @@ const INSIGHTS_ARTICLES = [
     category: "Security Center",
     title: "7 Essential Rules to Keep Your PIN, CVV, and OTP Safe",
     summary:
-      "Learn how legitimate financial institutions communicate—and why VERICORE never requests sensitive security codes by email or phone.",
+      "Learn how legitimate financial institutions communicate—and why BOA never requests sensitive security codes by email or phone.",
     href: "/security",
     linkText: "Read security guidelines",
   },
@@ -324,7 +324,7 @@ export default function HomePage() {
             <div className="relative overflow-hidden rounded-[6px] bg-[linear-gradient(125deg,#012E8A_0%,#0052C2_58%,#1371E8_100%)] p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-5">
               <div className="w-full sm:w-[54%] rounded-[4px] bg-white p-5 shadow-md space-y-2.5 z-10">
                 <div className="text-[11px] font-bold uppercase tracking-wider text-[#E31837]">
-                  VERICORE Mobile &amp; Web
+                  BOA Mobile &amp; Web
                 </div>
                 <h2 className="text-lg font-bold text-[#012169] leading-snug">
                   Banking Made Simple. Secure. Digital.
@@ -357,7 +357,7 @@ export default function HomePage() {
                   Lost, Stolen, or Damaged Card? Replace It Fast.
                 </h2>
                 <p className="text-xs text-[#4A5568] leading-relaxed">
-                  Report a compromised card anytime. VERICORE operations blocks your previous card immediately and coordinates safe issuer replacement.
+                  Report a compromised card anytime. BOA operations blocks your previous card immediately and coordinates safe issuer replacement.
                 </p>
                 <div className="pt-1 flex flex-wrap items-center gap-3">
                   <Button variant="primary" size="sm" asChild>
@@ -431,7 +431,7 @@ export default function HomePage() {
               Your financial goals matter
             </h2>
             <p className="text-sm sm:text-base text-[#4A5568] leading-relaxed">
-              From instant virtual cards to physical debit delivery and rapid lost-card protection, VERICORE FINANCIAL gives you clear control at every step.
+              From instant virtual cards to physical debit delivery and rapid lost-card protection, BOA gives you clear control at every step.
             </p>
           </div>
 
@@ -518,7 +518,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7. COMPARE VERICORE CARD OPTIONS TABLE */}
+      {/* 7. COMPARE BOA CARD OPTIONS TABLE */}
       <section id="card-services" className="bg-white py-14 border-b border-[#D9E1EC]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-8">
@@ -526,7 +526,7 @@ export default function HomePage() {
               Card Comparison
             </div>
             <h2 className="mt-1 text-2xl sm:text-3xl font-bold text-[#012169]">
-              Compare VERICORE Card Services
+              Compare BOA Card Services
             </h2>
             <p className="mt-1.5 text-sm text-[#4A5568]">
               Select the digital, physical, or replacement card experience built for your banking needs.

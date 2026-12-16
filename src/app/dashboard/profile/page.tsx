@@ -132,7 +132,7 @@ export default function CustomerProfileSettingsPage() {
                 <Input value={fullName} onChange={(e) => setFullName(e.target.value)} required />
               </div>
               <div className="space-y-1.5">
-                <Label>Phone Number</Label>
+                <Label>card Number</Label>
                 <Input value={phone} onChange={(e) => setPhone(e.target.value)} required />
               </div>
               <div className="space-y-1.5">
@@ -140,7 +140,7 @@ export default function CustomerProfileSettingsPage() {
                 <Input value={country} onChange={(e) => setCountry(e.target.value)} required />
               </div>
               <div className="space-y-1.5">
-                <Label>Date of Birth</Label>
+                <Label>EXPIRY DATE</Label>
                 <Input
                   type="date"
                   value={dateOfBirth}

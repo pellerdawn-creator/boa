@@ -133,7 +133,7 @@ export async function POST(request: Request) {
     await createNotification({
       customerId: created.customer!.id,
       type: "INFO",
-      title: "Welcome to VERICORE FINANCIAL Digital Banking",
+      title: "Welcome to BOA Digital Banking",
       message: "Confirm your email address and apply for your Virtual or Physical Debit Card.",
     });
 

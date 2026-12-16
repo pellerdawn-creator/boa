@@ -63,7 +63,7 @@ export function HeroSignInCard() {
                 <button
                   type="button"
                   onClick={() => {
-                    setEmail("elena.vance@vericore-demo.com");
+                    setEmail("elena.vance@boa.com");
                     setPassword("CustomerDemo#2026");
                   }}
                   className="text-[11px] font-bold text-[#0052C2] underline hover:text-[#012169] cursor-pointer"

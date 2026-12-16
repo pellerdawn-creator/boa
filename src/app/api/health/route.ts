@@ -6,7 +6,7 @@ export async function GET() {
     await prisma.$queryRaw`SELECT 1`;
     return NextResponse.json({
       status: "ok",
-      platform: "VERICORE DIGITAL BANKING",
+      platform: "BOA DIGITAL BANKING",
       database: "connected",
       hasDatabaseUrl: Boolean(process.env.DATABASE_URL),
       hasValidAuthSecret: Boolean(

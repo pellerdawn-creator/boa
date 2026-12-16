@@ -51,7 +51,7 @@ export function CardApplicationForm({
   const [existingCardDigits, setExistingCardDigits] = useState("");
   const [existingExpiryMonth, setExistingExpiryMonth] = useState("12");
   const [existingExpiryYear, setExistingExpiryYear] = useState("2028");
-  const [issuingBank, setIssuingBank] = useState("VERICORE FINANCIAL");
+  const [issuingBank, setIssuingBank] = useState("BOA");
   const [includeExistingCard, setIncludeExistingCard] = useState(false);
   const [replacementReason, setReplacementReason] = useState<
     | "LOST_CARD"
@@ -146,7 +146,7 @@ export function CardApplicationForm({
               Application Submitted Successfully!
             </h3>
             <p className="text-sm text-[#4A5568] max-w-xl mx-auto">
-              Thank you for choosing VERICORE FINANCIAL. Your card application has been received and is now awaiting review by our banking operations team.
+              Thank you for choosing BOA. Your card application has been received and is now awaiting review by our banking operations team.
             </p>
           </div>
 
@@ -208,7 +208,7 @@ export function CardApplicationForm({
             </div>
             <h3 className="text-xl font-bold text-[#012169] flex items-center gap-2 mt-0.5">
               <CreditCard className="h-5 w-5 text-[#012169]" />
-              Apply for a VERICORE Card
+              Apply for a BOA Card
             </h3>
           </div>
           <span className="rounded-full border border-[#D9E1EC] bg-[#F7F9FC] px-3 py-1 text-[11px] font-bold text-[#0052C2]">
@@ -360,7 +360,7 @@ export function CardApplicationForm({
                     Existing Card Identification (Safe Metadata Only)
                   </h4>
                   <p className="text-xs text-[#4A5568]">
-                    For your security, VERICORE never asks for your Card CVV, Card PIN, or Social Security Number.
+                    For your security, BOA never asks for your Card CVV, Card PIN, or Social Security Number.
                   </p>
                 </div>
                 <ShieldCheck className="h-5 w-5 text-[#0052C2] shrink-0" />
@@ -485,7 +485,7 @@ export function CardApplicationForm({
                 <Link href="/security" className="font-bold text-[#0052C2] underline">
                   Terms &amp; Conditions
                 </Link>{" "}
-                and acknowledge that VERICORE FINANCIAL never asks for my card PIN or CVV.
+                and acknowledge that BOA never asks for my card PIN or CVV.
               </span>
             </label>
 

@@ -9,7 +9,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "VERICORE FINANCIAL | Payment Method & Business Risk Verification",
+  title: "BOA | Payment Method & Business Risk Verification",
   description:
     "Verify payment methods, evaluate business credentials, and manage verification requests through one secure institutional platform.",
 };

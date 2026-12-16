@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import { SecurityWarningBanner } from "@/components/security-warning-banner";
 
 const SECURITY_RULES = [
-  "VERICORE FINANCIAL will never ask you to disclose your card PIN or CVV through email, telephone, or social media.",
+  "BOA will never ask you to disclose your card PIN or CVV through email, telephone, or social media.",
   "Never share your OTP with another person.",
   "Only access your account through our official website.",
   "Do not click suspicious links claiming to offer card activation or account verification.",
@@ -68,7 +68,7 @@ export default function DashboardSecurityCenterPage() {
 
       <Card className="shadow-none">
         <CardHeader className="border-b border-[#D9E1EC]">
-          <CardTitle>7 VERICORE Digital Banking Security Rules</CardTitle>
+          <CardTitle>7 BOA Digital Banking Security Rules</CardTitle>
         </CardHeader>
         <CardContent className="p-6">
           <ol className="space-y-2.5 text-sm text-[#1A202C]">

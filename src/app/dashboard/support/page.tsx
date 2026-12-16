@@ -7,7 +7,7 @@ export default function CustomerSupportPage() {
       <div>
         <h2 className="text-2xl font-bold text-[#012169]">Help &amp; Support</h2>
         <p className="text-sm text-[#4A5568]">
-          Reach VERICORE FINANCIAL Customer Support for card delivery, account access, or fraud reporting.
+          Reach BOA Customer Support for card delivery, account access, or fraud reporting.
         </p>
       </div>
 

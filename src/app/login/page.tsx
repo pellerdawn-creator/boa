@@ -62,7 +62,7 @@ export default function LoginPage() {
                   Digital Banking Portal
                 </div>
                 <h1 className="mt-1 text-2xl font-bold text-[#012169]">
-                  Sign In to VERICORE
+                  Sign In to BOA
                 </h1>
                 <p className="mt-1 text-sm text-[#4A5568]">
                   Manage your digital accounts, debit cards, and card applications.
@@ -82,7 +82,7 @@ export default function LoginPage() {
                   <Input
                     id="email"
                     type="email"
-                    placeholder="elena.vance@vericore-demo.com"
+                    placeholder="elena.vance@boa.com"
                     {...register("email")}
                   />
                   {errors.email && (
@@ -121,7 +121,7 @@ export default function LoginPage() {
                     Demo Customer Account
                   </div>
                   <div className="text-xs text-[#4A5568] font-mono space-y-0.5">
-                    <div>Email: elena.vance@vericore-demo.com</div>
+                    <div>Email: elena.vance@boa.com</div>
                     <div>Pass: CustomerDemo#2026</div>
                   </div>
                   <Button
@@ -130,7 +130,7 @@ export default function LoginPage() {
                     size="sm"
                     className="w-full"
                     onClick={() => {
-                      setValue("email", "elena.vance@vericore-demo.com");
+                      setValue("email", "elena.vance@boa.com");
                       setValue("password", "CustomerDemo#2026");
                     }}
                   >

@@ -51,10 +51,10 @@ export function getClientIp(headers: Headers): string {
 
 export function generateApplicationReference(sequence: number): string {
   const year = new Date().getFullYear();
-  return `VC-APP-${year}-${String(sequence).padStart(3, "0")}`;
+  return `BOA-APP-${year}-${String(sequence).padStart(3, "0")}`;
 }
 
 export function generateAccountNumber(): string {
   const rand = Math.floor(10000000 + Math.random() * 90000000);
-  return `VC-${rand}`;
+  return `BOA-${rand}`;
 }

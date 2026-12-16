@@ -71,7 +71,7 @@ export function verifyTotpCode(secret: string, token: string): boolean {
 }
 
 export function buildOtpAuthUri(email: string, secret: string): string {
-  const issuer = encodeURIComponent("VERICORE FINANCIAL");
+  const issuer = encodeURIComponent("BOA");
   const account = encodeURIComponent(email);
   return `otpauth://totp/${issuer}:${account}?secret=${secret}&issuer=${issuer}&algorithm=SHA1&digits=6&period=30`;
 }

@@ -162,7 +162,7 @@ export function DashboardShell({
             </button>
             <div>
               <h1 className="text-sm sm:text-base font-bold text-[#012169]">
-                VERICORE Digital Banking
+                BOA Digital Banking
               </h1>
               <p className="text-xs text-[#4A5568] hidden sm:block">
                 Accounts, Debit &amp; Virtual Cards, and Card Security

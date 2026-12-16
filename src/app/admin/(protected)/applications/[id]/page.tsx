@@ -260,7 +260,7 @@ export default async function AdminCardApplicationReviewPage({
       <div className="rounded-[4px] border border-[#D9E1EC] bg-[#EEF2F7] p-3.5 text-xs text-[#4A5568] flex items-center gap-2">
         <Lock className="h-4 w-4 text-[#012169] shrink-0" />
         <span>
-          <strong>Administrator Confidentiality Rule:</strong> Full PANs, CVVs, and PINs are never exposed to administrators or stored in VERICORE databases.
+          <strong>Administrator Confidentiality Rule:</strong> Full PANs, CVVs, and PINs are never exposed to administrators or stored in BOA databases.
         </span>
       </div>
 

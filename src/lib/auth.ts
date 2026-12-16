@@ -4,7 +4,7 @@ import crypto from "crypto";
 import { cookies, headers } from "next/headers";
 import { prisma } from "./prisma";
 
-export const SESSION_COOKIE_NAME = "vericore_session";
+export const SESSION_COOKIE_NAME = "boa_session";
 const SESSION_DURATION_SECONDS = 60 * 60 * 8;
 
 function getAuthSecret(): Uint8Array {
@@ -13,7 +13,7 @@ function getAuthSecret(): Uint8Array {
     if (process.env.NODE_ENV === "production") {
       throw new Error("AUTH_SECRET must be set to at least 32 characters in production.");
     }
-    return new TextEncoder().encode("vericore-dev-fallback-secret-change-in-production-32bytes");
+    return new TextEncoder().encode("boa-dev-fallback-secret-change-in-production-32bytes");
   }
   return new TextEncoder().encode(secret);
 }

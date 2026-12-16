@@ -65,7 +65,7 @@ export default function RegisterPage() {
             Digital Banking Enrollment
           </div>
           <h1 className="mt-1 text-2xl sm:text-3xl font-bold text-white">
-            Open Your VERICORE Digital Account
+            Open Your BOA Digital Account
           </h1>
           <p className="mt-1 text-sm text-[#EEF2F7]">
             Create your secure customer profile to apply for Virtual and Physical Debit Cards, manage balances, and track card delivery.
@@ -258,7 +258,7 @@ export default function RegisterPage() {
                   Security Promise
                 </div>
                 <p className="leading-relaxed">
-                  VERICORE never collects your Card PIN, CVV, or Social Security Number during registration.
+                  BOA never collects your Card PIN, CVV, or Social Security Number during registration.
                 </p>
               </CardContent>
             </Card>

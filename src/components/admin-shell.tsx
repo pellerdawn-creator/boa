@@ -155,7 +155,7 @@ export function AdminShell({
             </button>
             <div>
               <h1 className="text-sm sm:text-base font-bold text-[#012169]">
-                VERICORE Banking Operations &amp; Card Issuance
+                BOA Banking Operations &amp; Card Issuance
               </h1>
               <p className="text-xs text-[#4A5568] hidden sm:block">
                 Card Application Review, Authorized Issuance &amp; Security Controls

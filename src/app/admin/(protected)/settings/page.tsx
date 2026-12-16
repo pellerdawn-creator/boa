@@ -88,7 +88,7 @@ export default async function AdminSettingsPage() {
             <Lock className="h-4 w-4 text-[#012169] shrink-0 mt-0.5" />
             <span>
               <strong className="text-[#012169]">Zero Sensitive Credential Exposure:</strong>{" "}
-              VERICORE FINANCIAL never collects, stores, or exposes full card numbers, CVVs, or PINs to administrators or in customer emails. Card credentials are managed exclusively by the authorized card issuer.
+              BOA never collects, stores, or exposes full card numbers, CVVs, or PINs to administrators or in customer emails. Card credentials are managed exclusively by the authorized card issuer.
             </span>
           </p>
         </CardContent>

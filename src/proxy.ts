@@ -3,7 +3,7 @@ import type { NextRequest } from "next/server";
 
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
-  const sessionCookie = request.cookies.get("vericore_session")?.value;
+  const sessionCookie = request.cookies.get("boa_session")?.value;
 
   if (pathname.startsWith("/dashboard") && !sessionCookie) {
     return NextResponse.redirect(new URL("/login", request.url));

@@ -94,7 +94,7 @@ export const cardApplicationSchema = z
       if (key in val && val[key] !== undefined && val[key] !== "") {
         ctx.addIssue({
           code: z.ZodIssueCode.custom,
-          message: `Sensitive credential "${key}" must never be transmitted or stored by VERICORE FINANCIAL.`,
+          message: `Sensitive credential "${key}" must never be transmitted or stored by BOA.`,
         });
       }
     }

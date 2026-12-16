@@ -129,7 +129,7 @@ export function CustomerCardsManager({ initialCards }: { initialCards: CustomerC
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2">
                       <span className="text-xs font-bold tracking-wider uppercase">
-                        VERICORE FINANCIAL
+                        BOA
                       </span>
                       {card.isDemo && (
                         <span className="rounded bg-white/20 px-1.5 py-0.5 text-[10px] font-bold">

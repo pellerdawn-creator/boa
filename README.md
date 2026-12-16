@@ -1,8 +1,8 @@
-# VERICORE FINANCIAL
+# BOA
 
 **Full-Stack Fintech Card Verification & Business Risk Assessment Platform**
 
-VERICORE FINANCIAL is an enterprise portfolio platform demonstrating how a modern financial technology institution receives payment verification requests from businesses, tokenizes test-mode payment methods without touching raw card credentials, screens corporate risk indicators, conducts MFA-protected manual administrator reviews, and communicates decisions via Resend.
+BOA is an enterprise portfolio platform demonstrating how a modern financial technology institution receives payment verification requests from businesses, tokenizes test-mode payment methods without touching raw card credentials, screens corporate risk indicators, conducts MFA-protected manual administrator reviews, and communicates decisions via Resend.
 
 ---
 
@@ -75,12 +75,12 @@ Models: `User`, `Business`, `Application`, `AdminReview`, `RiskIndicator`, `Emai
 
 ## Portfolio Demo Mode Credentials
 
-When `NEXT_PUBLIC_DEMO_MODE="true"`, a visible **DEMO MODE** banner is displayed and 10 fictional applications (`VF-2026-001` – `VF-2026-010`) are seeded across Approved, Rejected, Escalated, Additional Info Requested, and Pending Manual Review states.
+When `NEXT_PUBLIC_DEMO_MODE="true"`, a visible **DEMO MODE** banner is displayed and 10 fictional applications (`BOA-APP-2026-001` – `BOA-APP-2026-010`) are seeded across Approved, Rejected, Escalated, Additional Info Requested, and Pending Manual Review states.
 
 | Portal | URL | Email | Password | MFA |
 | --- | --- | --- | --- | --- |
 | **Business Portal** | `/login` | `treasury@meridianlogistics.com` | `BusinessDemo#2026` | Optional |
-| **Admin Portal** | `/admin/login` | `admin@vericore.financial` | `AdminVericore#2026` | Required (`JBSWY3DPEHPK3PXP`) |
+| **Admin Portal** | `/admin/login` | `admin@boa.com` | `AdminBOA#2026` | Required (`JBSWY3DPEHPK3PXP`) |
 
 ---
 

@@ -18,7 +18,7 @@ export function SecurityWarningBanner({ compact = false }: { compact?: boolean }
             <span>Protect Your Card &amp; Digital Banking Credentials</span>
           </div>
           <p className="text-[#EEF2F7] leading-relaxed">
-            Beware of scammers pretending to represent VERICORE FINANCIAL. Never share your card PIN, CVV, OTP, password, or online banking credentials with anyone.
+            Beware of scammers pretending to represent BOA. Never share your card PIN, CVV, OTP, password, or online banking credentials with anyone.
           </p>
           {!compact && (
             <div className="pt-1">
