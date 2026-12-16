@@ -247,14 +247,18 @@ export async function POST(request: Request) {
       referenceNumber,
     });
 
-    await sendAndLogEmail({
-      applicationId: created.id,
-      recipient: data.email,
-      templateKey: "application_received",
-      subject: tpl.subject,
-      text: tpl.text,
-      html: tpl.html,
-    });
+    try {
+      await sendAndLogEmail({
+        applicationId: created.id,
+        recipient: data.email,
+        templateKey: "application_received",
+        subject: tpl.subject,
+        text: tpl.text,
+        html: tpl.html,
+      });
+    } catch (emailErr) {
+      console.error("Card application email logging failed:", emailErr);
+    }
 
     await logAudit({
       adminId: null,
@@ -273,9 +277,15 @@ export async function POST(request: Request) {
     return NextResponse.json({ application: created }, { status: 201 });
   } catch (err) {
     console.error("POST /api/card-applications error:", err);
-    return NextResponse.json(
-      { error: "Unable to submit card application" },
-      { status: 500 }
-    );
+    const code =
+      err && typeof err === "object" && "code" in err
+        ? String((err as { code?: unknown }).code)
+        : undefined;
+    const message = !process.env.DATABASE_URL
+      ? "Database connection is not configured on the server (missing DATABASE_URL)."
+      : code
+      ? `Unable to submit card application (DB error ${code}).`
+      : "Unable to submit card application. Please verify database connectivity.";
+    return NextResponse.json({ error: message }, { status: 500 });
   }
 }

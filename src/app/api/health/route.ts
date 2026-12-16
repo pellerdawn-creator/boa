@@ -8,6 +8,10 @@ export async function GET() {
       status: "ok",
       platform: "VERICORE DIGITAL BANKING",
       database: "connected",
+      hasDatabaseUrl: Boolean(process.env.DATABASE_URL),
+      hasValidAuthSecret: Boolean(
+        process.env.AUTH_SECRET && process.env.AUTH_SECRET.length >= 32
+      ),
       stripeIssuingConfigured: Boolean(
         process.env.STRIPE_SECRET_KEY?.startsWith("sk_") &&
           process.env.STRIPE_ISSUING_ENABLED === "true"
@@ -18,7 +22,18 @@ export async function GET() {
   } catch (err) {
     console.error("Health check error:", err);
     return NextResponse.json(
-      { status: "error", database: "unreachable" },
+      {
+        status: "error",
+        database: "unreachable",
+        hasDatabaseUrl: Boolean(process.env.DATABASE_URL),
+        hasValidAuthSecret: Boolean(
+          process.env.AUTH_SECRET && process.env.AUTH_SECRET.length >= 32
+        ),
+        errorCode:
+          err && typeof err === "object" && "code" in err
+            ? String((err as { code?: unknown }).code)
+            : "DB_CONNECTION_ERROR",
+      },
       { status: 500 }
     );
   }
